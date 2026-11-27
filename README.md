@@ -1,10 +1,24 @@
-# Ibrahim Shahen
+Full-stack software engineer | Web & mobile | Next.js, React, TypeScript, Python | Payments, APIs, DevOps
 
-Software Engineer building commerce infrastructure for Arabic-speaking markets.
+# Ibrahim
 
-## Stack
+Software engineer with a background in both software development and commerce, building web and mobile applications for international markets.
 
-Next.js · TypeScript · Python · Saleor · GraphQL · Redis
+## Focus areas
+- Full-stack web development with Next.js, React and TypeScript
+- Backend services and API design (Python, GraphQL, REST)
+- Payment integrations and transactional workflows
+- Cross-platform mobile development with React Native
+- Server deployment, containerization and hosting
+- Multilingual applications with right-to-left (RTL) support
+
+## Technologies
+![Next.js](https://img.shields.io/badge/-Next.js-000?logo=nextdotjs)
+![React](https://img.shields.io/badge/-React-20232a?logo=react)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776ab?logo=python&logoColor=white)
+![GraphQL](https://img.shields.io/badge/-GraphQL-e10098?logo=graphql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ed?logo=docker&logoColor=white)
 
 ## PROTON
 
