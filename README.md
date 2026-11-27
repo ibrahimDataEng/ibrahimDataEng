@@ -1,5 +1,3 @@
-Full-stack software engineer | Web & mobile | Next.js, React, TypeScript, Python | Payments, APIs, DevOps
-
 # Ibrahim
 
 Software engineer with a background in both software development and commerce, building web and mobile applications for international markets.
